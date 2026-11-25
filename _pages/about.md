@@ -211,6 +211,8 @@ N.B.: **<sup>\*</sup>** indicates equal contribution.
 - Individual Scholarship from Sichuan University
 - Meritorious Winner in Mathematical Contest in Modeling by COMAP 
 
+<div class="homepage-bottom-space" aria-hidden="true"></div>
+
 <!--
 # 💬 Invited Talks
 - *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
