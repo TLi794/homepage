@@ -4,9 +4,14 @@
 
 <div itemscope itemtype="http://schema.org/Person" class="profile_box">
 
-  <div class="author__avatar">
-    <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}" style="filter: brightness(1.25) saturate(1.1);">
+  <div class="author__avatar author__avatar-carousel" role="group" aria-label="Portrait photos" data-avatar-carousel>
+    <img src="{{ author.avatar | relative_url }}" class="author__avatar-image is-active" alt="{{ author.name }} outdoors" style="filter: brightness(1.25) saturate(1.1);" aria-hidden="false">
+    <img src="{{ '/images/me2-grayblue.png' | relative_url }}" class="author__avatar-image" alt="{{ author.name }} headshot" aria-hidden="true">
+    <button class="author__avatar-arrow author__avatar-arrow--previous" type="button" aria-label="Previous photo" data-avatar-previous><span aria-hidden="true">&#10094;</span></button>
+    <button class="author__avatar-arrow author__avatar-arrow--next" type="button" aria-label="Next photo" data-avatar-next><span aria-hidden="true">&#10095;</span></button>
   </div>
+
+  <script defer src="{{ '/assets/js/portrait-carousel.js' | relative_url }}"></script>
 
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
