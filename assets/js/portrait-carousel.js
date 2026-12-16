@@ -1,5 +1,5 @@
 document.querySelectorAll('[data-avatar-carousel]').forEach((carousel) => {
-  const photos = Array.from(carousel.querySelectorAll('.author__avatar-image'));
+  const photos = Array.from(carousel.querySelectorAll('.author__avatar-photo'));
   if (photos.length < 2) return;
 
   let current = 0;

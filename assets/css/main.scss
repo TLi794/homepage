@@ -105,34 +105,22 @@
 
 .author__avatar-carousel {
     position: relative;
-    display: block;
-    width: 75px;
-    aspect-ratio: 1;
-    overflow: hidden;
-    border-radius: 50%;
 
-    @include breakpoint($large) {
-        width: 175px;
-    }
-
-    img.author__avatar-image {
-        position: absolute;
-        inset: 0;
-        display: block;
-        width: 100%;
-        height: 100%;
-        max-width: none;
-        min-width: 0;
-        padding: 0;
-        border: 0;
-        border-radius: 50%;
-        object-fit: cover;
+    img.author__avatar-photo {
         opacity: 0;
         transition: opacity 220ms ease;
     }
 
-    img.author__avatar-image.is-active {
+    img.author__avatar-photo.is-active {
         opacity: 1;
+    }
+
+    img.author__avatar-photo--secondary {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        object-fit: cover;
     }
 }
 
@@ -180,7 +168,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .author__avatar-carousel img.author__avatar-image,
+    .author__avatar-carousel img.author__avatar-photo,
     .author__avatar-arrow {
         transition: none;
     }
