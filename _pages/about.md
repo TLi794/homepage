@@ -203,7 +203,7 @@ N.B.: **<sup>\*</sup>** indicates equal contribution.
 
 # 🎖 Honors and Awards
 - Third Prize in China Graduate AI Innovation Competition
-- Postgraduate Studentship (PGS) Award from Hong Kong University of Science and Technology (Guangzhou)
+- Postgraduate Studentship (PGS) Award from The Hong Kong University of Science and Technology (Guangzhou)
 - Outstanding Bachelor’s Dissertation of Sichuan University 
 - Outstanding Graduate of Sichuan University
 - Outstanding Undergraduate of Sichuan University
