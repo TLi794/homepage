@@ -91,6 +91,27 @@
 
 }
 
+.page__content .paper-links {
+    a {
+        display: inline-block;
+        padding: 0.1em 0.55em;
+        border-radius: 0.45em;
+        background-color: rgba(100, 105, 112, 0.11);
+        text-decoration: none;
+        white-space: nowrap;
+
+        &:hover, &:focus-visible {
+            background-color: rgba(100, 105, 112, 0.2);
+            text-decoration: none;
+        }
+    }
+
+    strong {
+        margin: 0 0.15em;
+        font-weight: 700;
+    }
+}
+
 .paper-box + .paper-box {
     padding-top: 1em;
 }

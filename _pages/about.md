@@ -74,7 +74,7 @@ Beyond my academic research, I am an algorithm engineer intern at Knowin AI, whe
 
 Haitian Li<sup>*</sup>, **Tianfu Li<sup>*</sup>**, Xuxi Zhao, Zizheng Liu, et al.
 
-<p><a href="https://lihaitian.com/Elastic-WAM/">Project Page</a> | <a href="https://arxiv.org/abs/2611.14257">ArXiv Preprint</a></p>
+<p class="paper-links"><a href="https://lihaitian.com/Elastic-WAM/">Project Page</a> <strong aria-hidden="true">|</strong> <a href="https://arxiv.org/abs/2611.14257">ArXiv Preprint</a></p>
 
 - Introduced a unified field that decides when, how far, and where to refine imagined futures, improving robotic manipulation while reducing inference latency by 32.2% on RoboCasa-GR1.
 </div>
@@ -87,7 +87,7 @@ Haitian Li<sup>*</sup>, **Tianfu Li<sup>*</sup>**, Xuxi Zhao, Zizheng Liu, et al
 
 **Tianfu Li<sup>*</sup>**, Haoxuan Xu<sup>*</sup>, Wenbo Chen<sup>*</sup>, Haitian Li, et al.
 
-<p><a href="https://haoxuanxu1024.github.io/SLIP_VLA/">Project Page</a> | <a href="https://arxiv.org/abs/2609.33575">ArXiv Preprint</a></p>
+<p class="paper-links"><a href="https://haoxuanxu1024.github.io/SLIP_VLA/">Project Page</a> <strong aria-hidden="true">|</strong> <a href="https://arxiv.org/abs/2609.33575">ArXiv Preprint</a></p>
 
 - Generates temporally dense future representations in a single 12 ms denoising step and shapes them for perception and control to enable efficient future-aware robot manipulation.
 </div>
@@ -100,7 +100,7 @@ Haitian Li<sup>*</sup>, **Tianfu Li<sup>*</sup>**, Xuxi Zhao, Zizheng Liu, et al
 
 Wenbo Chen<sup>*</sup>, **Tianfu Li<sup>*</sup>**, Haoxuan Xu<sup>*</sup>, Zhihao Cao, et al.
 
-<p><a href="https://bobc-123.github.io/MVG-WAM/">Project Page</a> | <a href="https://arxiv.org/abs/2609.37793">ArXiv Preprint</a></p>
+<p class="paper-links"><a href="https://bobc-123.github.io/MVG-WAM/">Project Page</a> <strong aria-hidden="true">|</strong> <a href="https://arxiv.org/abs/2609.37793">ArXiv Preprint</a></p>
 
 - Models cross-view geometry with an epipolar-constrained global state and view-specific features, improving multi-view robotic manipulation without inference-time depth decoding.
 </div>
@@ -113,7 +113,7 @@ Wenbo Chen<sup>*</sup>, **Tianfu Li<sup>*</sup>**, Haoxuan Xu<sup>*</sup>, Zhiha
 
 Haoxuan Xu<sup>*</sup>, Yi Liu<sup>*</sup>, **Tianfu Li**, Ruolin Shen, et al.
 
-<p><a href="https://github.com/HaoxuanXU1024/IRPO">Project Page</a> | <a href="https://arxiv.org/abs/2512.00814">ArXiv Preprint</a> | NeurIPS 2026</p>
+<p class="paper-links"><a href="https://github.com/HaoxuanXU1024/IRPO">Project Page</a> <strong aria-hidden="true">|</strong> <a href="https://arxiv.org/abs/2512.00814">ArXiv Preprint</a> <strong aria-hidden="true">|</strong> NeurIPS 2026</p>
 
 - Applies GRPO post-training to hard image restoration samples with fidelity and quality-aware rewards, improving AdaIR by 0.93 dB in-domain and 3.43 dB out-of-domain.
 </div>
