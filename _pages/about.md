@@ -113,7 +113,7 @@ Wenbo Chen<sup>*</sup>, **Tianfu Li<sup>*</sup>**, Haoxuan Xu<sup>*</sup>, Zhiha
 
 Haoxuan Xu<sup>*</sup>, Yi Liu<sup>*</sup>, **Tianfu Li**, Ruolin Shen, et al.
 
-Conference on Neural Information Processing Systems (NeurIPS), 2026
+Conference on Neural Information Processing Systems (NeurIPS), 2026.
 
 <p class="paper-links"><a href="https://github.com/HaoxuanXU1024/IRPO">Project Page</a> <strong aria-hidden="true">|</strong> <a href="https://arxiv.org/abs/2512.00814">ArXiv Preprint</a></p>
 
