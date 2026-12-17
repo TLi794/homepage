@@ -25,7 +25,7 @@ My research interest includes neural machine translation and computer vision. I 
 
 Hi! I'm Tianfu Li (李天夫), currently an algorithm researcher at Maniformer Team, AgiBot, where I work on improving robot policies through human egocentric data. I received my M.Phil. degree in Robotics and Autonomous Systems from The Hong Kong University of Science and Technology (Guangzhou), where I was supervised by [Prof. Haoang Li (李昊昂)](https://sites.google.com/view/haoangli/homepage) and [Prof. Lujia Wang (王鲁佳)](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/?id=353).
 
-My research interests include World-Action Models (WAMs), Vision-Language-Action models (VLAs), and Vision-and-Language Navigation (VLN).
+My research interests include Embodied AI, Multimodal AI and Agentic AI.
 
 <!--
 Beyond my academic research, I am an algorithm engineer intern at Knowin AI, where I work on developing advanced robotic manipulation algorithms, bridging the gap between high-level task understanding and low-level motor control. I am passionate about creating embodied agents that can seamlessly interact with humans and their surroundings through natural language instructions and visual perception.
