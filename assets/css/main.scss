@@ -175,6 +175,11 @@
 .author__avatar-arrow--previous { left: 5px; }
 .author__avatar-arrow--next { right: 5px; }
 
+@include breakpoint($large) {
+    .author__avatar-arrow--previous { left: 10px; }
+    .author__avatar-arrow--next { right: 10px; }
+}
+
 .author__avatar-carousel:hover .author__avatar-arrow,
 .author__avatar-carousel:focus-within .author__avatar-arrow {
     opacity: 1;
